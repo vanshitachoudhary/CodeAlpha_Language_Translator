@@ -1,60 +1,116 @@
 # 🌍 Lingua AI - AI Language Translator
 
-> Translate Beyond Borders with AI
+> ### Translate Beyond Borders with AI
+> **CodeAlpha Python Programming Internship | Task 1**
 
-A modern AI-powered Language Translation Tool built using **Python**, **Streamlit**, **Deep Translator**, and **gTTS**. This project was developed as **Task 1** for the **CodeAlpha Python Programming Internship**.
-
----
-
-## 🚀 Features
-
-- 🌐 Translate text into multiple languages
-- 🤖 Auto Detect Source Language
-- 🔄 Swap Source & Target Languages
-- 🔊 Text-to-Speech Support
-- 📥 Download Translation
-- 📝 Character & Word Counter
-- 🕒 Translation History
-- 🎨 Modern Streamlit UI
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Deployed-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+![Project](https://img.shields.io/badge/Project-CodeAlpha-blue?style=for-the-badge)
 
 ---
 
-## 🛠️ Tech Stack
+## 🌐 Live Demo
+
+🔗 **https://codealphalanguagetranslator-2sgtw9kpphkygnc4b5zktj.streamlit.app/**
+
+---
+
+## 📂 GitHub Repository
+
+🔗 **https://github.com/vanshitachoudhary/CodeAlpha_Language_Translator**
+
+---
+
+# 📖 About the Project
+
+**Lingua AI** is a modern AI-powered Language Translation application developed using **Python**, **Streamlit**, **Deep Translator**, and **Google Text-to-Speech (gTTS)**.
+
+The application enables users to translate text into multiple languages instantly while providing a clean interface, voice output, downloadable translations, language swapping, automatic language detection, and translation history.
+
+This project was developed as **Task 1** for the **CodeAlpha Python Programming Internship**.
+
+---
+
+# ✨ Features
+
+| Feature | Available |
+|---------|:---------:|
+| 🌍 Translate into 100+ Languages | ✅ |
+| 🤖 Auto Detect Language | ✅ |
+| 🔄 Swap Languages | ✅ |
+| 🔊 Text-to-Speech | ✅ |
+| 📥 Download Translation | ✅ |
+| 📝 Character Counter | ✅ |
+| 📊 Word Counter | ✅ |
+| 🕒 Translation History | ✅ |
+| 🎨 Modern Responsive UI | ✅ |
+
+---
+
+# 🛠️ Tech Stack
+
+### Programming Language
 
 - Python 3.11+
+
+### Framework
+
 - Streamlit
+
+### Translation Service
+
 - Deep Translator
+- Google Translator
+
+### Text-to-Speech
+
 - Google Text-to-Speech (gTTS)
 
 ---
 
-## 📂 Project Structure
+# 📁 Project Structure
 
-```
-Lingua-AI/
+```text
+CodeAlpha_Language_Translator/
 │
 ├── app.py
 ├── translator.py
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-└── voice.mp3 (Generated Automatically)
+├── voice.mp3
+└── venv/
 ```
 
 ---
 
-## ⚙️ Installation
+# ⚙️ Installation
 
-### Clone Repository
+### Clone the Repository
 
 ```bash
-git clone https://github.com/YourUsername/Lingua-AI.git
+git clone https://github.com/vanshitachoudhary/CodeAlpha_Language_Translator.git
 ```
 
-### Move to Project
+### Navigate to Project Folder
 
 ```bash
-cd Lingua-AI
+cd CodeAlpha_Language_Translator
+```
+
+### Create Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### Activate Virtual Environment
+
+**Windows**
+
+```bash
+venv\Scripts\activate
 ```
 
 ### Install Dependencies
@@ -63,7 +119,7 @@ cd Lingua-AI
 pip install -r requirements.txt
 ```
 
-### Run Application
+### Run the Application
 
 ```bash
 streamlit run app.py
@@ -71,36 +127,62 @@ streamlit run app.py
 
 ---
 
-## 📸 Screenshots
+# 📦 Dependencies
 
-> Add screenshots of the application here before submitting.
-
-Example:
-
-- Home Screen
-- Translation Result
-- Translation History
+- Streamlit
+- Deep Translator
+- gTTS
 
 ---
 
-## 🎯 Future Improvements
+# 🚀 Application Workflow
 
-- Copy Button
-- OCR Image Translation
-- Voice Input
-- Theme Switcher
-- Translation Analytics
+1. Enter the text to translate.
+2. Select the source language.
+3. Select the target language.
+4. Click **Translate**.
+5. View translated output instantly.
+6. Listen using **Text-to-Speech**.
+7. Download translated text.
+8. View translation history.
 
 ---
 
-## 👩‍💻 Developed By
+# 🎯 Future Enhancements
+
+- 🎙️ Voice Input
+- 🖼️ OCR Image Translation
+- 📄 Export Translation as PDF
+- ⭐ Favourite Translations
+- 🤖 AI Grammar Suggestions
+- ☁️ Cloud Translation History
+
+---
+
+# 👩‍💻 Developer
 
 **Vanshita Choudhary**
 
-Python Developer | AI Enthusiast
+**Python Developer | AI Enthusiast**
+
+### GitHub
+
+🔗 https://github.com/vanshitachoudhary
+
+### LinkedIn
+
+🔗 https://www.linkedin.com/in/vanshita-choudhary-53840435b
 
 ---
 
-## 📜 License
+# 📜 License
 
-This project is developed for educational purposes as part of the **CodeAlpha Internship Program**.
+This project was developed for educational purposes as part of the **CodeAlpha Python Programming Internship**.
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, consider giving this repository a **Star ⭐**.
+
+Thank you for visiting this project! 🚀
